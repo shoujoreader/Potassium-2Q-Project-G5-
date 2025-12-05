@@ -1,0 +1,320 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: linear-gradient(to bottom, #ffffff, #b1b4b0, #ffffff);
+    color: #000000;
+    text-shadow: 0 0 5px #000000;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    background: #111111;
+    color: #B1D430;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 10px;
+    background: linear-gradient(to bottom, #111111, #4b860c);
+    border-bottom: 1px solid #676767;
+}
+
+nav a {
+    text-decoration: none;
+    color: #C6E772;
+    font-size: 0.95rem;
+    padding-bottom: 5px;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    height: 2px;
+    bottom: 0;
+    background-color: #B1D430;
+    transition: width 0.3s ease-in-out;
+    width: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a.active::after {
+    width: 100%;
+    background-color: #B1D430;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.col-large {
+    flex: 3 1 300px;
+}
+
+.col-small {
+    flex: 2 1 250px;
+}
+
+.main {
+    background-image: url('https://www.hrw.org/sites/default/files/styles/embed_xxl/public/multimedia_images_2016/2016-12-philippines.jpg?itok=Z7UbAvZ2');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 150px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.sidebar-ad-img {
+    background-image: url('https://miro.medium.com/v2/resize:fit:1400/1*RRXX7hlPnYDp8uVfJkSWYA.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 150px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.office-photo-img {
+    background-image: url('https://assets2.rappler.com/2021/09/PSHS-ncc-2.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 150px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.mini-topics a {
+    color: #000000;
+    text-shadow: 1px 5px 5px#000000;
+    text-decoration: none;
+}
+
+.mini-topics a:hover {
+    transition: .2s;
+    color: #585858;
+    text-shadow: 1px 5px 5px#152211;
+    text-decoration: none;
+}
+
+.mini-topics:active {
+    color: #ffffff;
+    text-shadow: 0 0 5px #000000;
+}
+
+.photo {
+    background-image: url('https://cdn.manilastandard.net/wp-content/uploads/2021/12/love-Pisay.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.hero-banner-img {
+    background-image: url('https://www.re-thinkingthefuture.com/wp-content/uploads/2023/01/A8915-Bagong-Senado-New-Senate-Building-by-Aecom-Image-2-1024x768.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 150px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.page-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.page-images img {
+    width: 400px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #111111;
+}
+
+.page-header {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 60px auto 40px;
+    color: #000000;
+    text-shadow: 0 0 10px #4b860c;
+    letter-spacing: 2px;
+}
+
+.full-content-box {
+    background: linear-gradient(to top, #3c3c3b80, #111111);
+    padding: 30px;
+    border-radius: 5px;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+
+.main {
+    max-width: 1200px;
+    margin: 20px auto;
+    height: 300px;
+}
+
+
+.content-box {
+    background: linear-gradient(to top, #3c3c3b80, #111111);
+    padding: 15px;
+    border: none;
+    height: fit-content;
+    color: #ffffff;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #676767;
+    padding-bottom: 10px;
+}
+
+.mantra-box {
+    background: linear-gradient(to top, #6a9611, #111111);
+    color: white;
+    text-shadow: 0 0 100px #ffffff;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.reference-section.mini {
+    width: 55%;
+    margin-left: 50px;
+    font-size: 12px;
+    border-radius: 5px;
+    text-shadow: none;
+}
+
+.reference-section.mini h4 {
+    margin: 0 0 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.reference-section.mini ul {
+    padding-left: 15px;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.reference-section.mini li {
+    margin-bottom: 4px;
+}
+
+footer {
+    background: linear-gradient(to top, #111111, #4b860c);
+    padding: 30px 0;
+    margin-top: 10px;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+.footer-links {
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.footer-nav-a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-nav-a:hover {
+    color: #000000;
+    transition: .3s;
+    text-shadow: 0 0 7px #000000;
+}
+
+.footer-nav-a:active {
+    color: #9cff31;
+    transition: none;
+    text-shadow: 0 0 7px #000000;
+}
+
+.footer-logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 20;
+    position: relative;
+}
+
+.References {
+    font-size: 10px;
+    width: 600px;
+    height: auto;
+    border: 2.5px #111111 dashed;
+    border-radius: 15px;
+    padding: 15px;
+}
